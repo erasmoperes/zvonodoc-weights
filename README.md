@@ -1,2 +1,9 @@
 # zvonodoc-weights
-Веса моделей zvonodoc (ONNX): GigaAM v3 ASR + pyannote-segmentation-3.0 + wespeaker r34-LM. Чанки 50МБ + sha256-манифест. Лицензии: MIT/CC-BY-4.0 в ассетах.
+
+Открытые веса ONNX-моделей с приложенными лицензиями:
+
+- **GigaAM v3** (ASR, русский) — MIT
+- **pyannote/segmentation-3.0** — MIT
+- **wespeaker resnet34-LM** — CC-BY-4.0
+
+Тексты лицензий и атрибуция — в ассетах релиза (`*.LICENSE` / `*.NOTICE.md`).
